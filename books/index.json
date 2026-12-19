@@ -1,73 +1,73 @@
 {
-  "updated_at": "2026-12-12T19:05:48Z",
+  "updated_at": "2026-12-19T09:44:47Z",
   "magazines": [
     {
       "id": "01_economist",
       "name": "经济学人 The Economist",
-      "latest_issue": "te_2026.12.12",
+      "latest_issue": "te_2026.12.19",
       "file_count": 3,
       "files": [
         {
-          "name": "TheEconomist.2026.12.12.epub",
+          "name": "TheEconomist.2026.12.19.epub",
           "format": "epub",
           "icon": "📖",
           "label": "EPUB",
-          "size": 5964008,
-          "size_str": "5.7 MB",
-          "url": "books/01_economist/te_2026.12.12/TheEconomist.2026.12.12.epub"
+          "size": 9356439,
+          "size_str": "8.9 MB",
+          "url": "books/01_economist/te_2026.12.19/TheEconomist.2026.12.19.epub"
         },
         {
-          "name": "TheEconomist.2026.12.12.mobi",
+          "name": "TheEconomist.2026.12.19.mobi",
           "format": "mobi",
           "icon": "📱",
           "label": "MOBI",
-          "size": 7475109,
-          "size_str": "7.1 MB",
-          "url": "books/01_economist/te_2026.12.12/TheEconomist.2026.12.12.mobi"
+          "size": 10976912,
+          "size_str": "10.5 MB",
+          "url": "books/01_economist/te_2026.12.19/TheEconomist.2026.12.19.mobi"
         },
         {
-          "name": "TheEconomist.2026.12.12.pdf",
+          "name": "TheEconomist.2026.12.19.pdf",
           "format": "pdf",
           "icon": "📄",
           "label": "PDF",
-          "size": 8568649,
-          "size_str": "8.2 MB",
-          "url": "books/01_economist/te_2026.12.12/TheEconomist.2026.12.12.pdf"
+          "size": 12410274,
+          "size_str": "11.8 MB",
+          "url": "books/01_economist/te_2026.12.19/TheEconomist.2026.12.19.pdf"
         }
       ]
     },
     {
       "id": "02_new_yorker",
       "name": "纽约客 The New Yorker",
-      "latest_issue": "2026.12.14",
+      "latest_issue": "2026.12.21",
       "file_count": 3,
       "files": [
         {
-          "name": "new_yorker.2026.12.14.epub",
+          "name": "new_yorker.2026.12.21.epub",
           "format": "epub",
           "icon": "📖",
           "label": "EPUB",
-          "size": 7318834,
-          "size_str": "7.0 MB",
-          "url": "books/02_new_yorker/2026.12.14/new_yorker.2026.12.14.epub"
+          "size": 6298275,
+          "size_str": "6.0 MB",
+          "url": "books/02_new_yorker/2026.12.21/new_yorker.2026.12.21.epub"
         },
         {
-          "name": "new_yorker.2026.12.14.mobi",
+          "name": "new_yorker.2026.12.21.mobi",
           "format": "mobi",
           "icon": "📱",
           "label": "MOBI",
-          "size": 12429790,
-          "size_str": "11.9 MB",
-          "url": "books/02_new_yorker/2026.12.14/new_yorker.2026.12.14.mobi"
+          "size": 10446008,
+          "size_str": "10.0 MB",
+          "url": "books/02_new_yorker/2026.12.21/new_yorker.2026.12.21.mobi"
         },
         {
-          "name": "new_yorker.2026.12.14.pdf",
+          "name": "new_yorker.2026.12.21.pdf",
           "format": "pdf",
           "icon": "📄",
           "label": "PDF",
-          "size": 13109477,
-          "size_str": "12.5 MB",
-          "url": "books/02_new_yorker/2026.12.14/new_yorker.2026.12.14.pdf"
+          "size": 11094988,
+          "size_str": "10.6 MB",
+          "url": "books/02_new_yorker/2026.12.21/new_yorker.2026.12.21.pdf"
         }
       ]
     },
