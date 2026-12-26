@@ -1,38 +1,20 @@
 {
-  "updated_at": "2026-12-19T09:44:47Z",
+  "updated_at": "2026-12-26T10:43:28Z",
   "magazines": [
     {
       "id": "01_economist",
       "name": "经济学人 The Economist",
-      "latest_issue": "te_2026.12.19",
-      "file_count": 3,
+      "latest_issue": "te_2026.12.26",
+      "file_count": 1,
       "files": [
         {
           "name": "TheEconomist.2026.12.19.epub",
           "format": "epub",
           "icon": "📖",
           "label": "EPUB",
-          "size": 9356439,
-          "size_str": "8.9 MB",
-          "url": "books/01_economist/te_2026.12.19/TheEconomist.2026.12.19.epub"
-        },
-        {
-          "name": "TheEconomist.2026.12.19.mobi",
-          "format": "mobi",
-          "icon": "📱",
-          "label": "MOBI",
-          "size": 10976912,
-          "size_str": "10.5 MB",
-          "url": "books/01_economist/te_2026.12.19/TheEconomist.2026.12.19.mobi"
-        },
-        {
-          "name": "TheEconomist.2026.12.19.pdf",
-          "format": "pdf",
-          "icon": "📄",
-          "label": "PDF",
-          "size": 12410274,
-          "size_str": "11.8 MB",
-          "url": "books/01_economist/te_2026.12.19/TheEconomist.2026.12.19.pdf"
+          "size": 15087072,
+          "size_str": "14.4 MB",
+          "url": "books/01_economist/te_2026.12.26/TheEconomist.2026.12.19.epub"
         }
       ]
     },
